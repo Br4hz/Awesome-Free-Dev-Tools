@@ -31,6 +31,7 @@ A curated list of powerful **free tools for developers** — coding, design, API
 - Figma – UI/UX design collaboration
 - Canva – Simple design creator
 - Photopea – Photoshop alternative in browser
+- Photo Tool Shed – Free in-browser tools for compressing, resizing and converting image assets: https://phototoolshed.com/
 
 ---
 
