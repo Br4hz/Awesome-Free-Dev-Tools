@@ -38,6 +38,7 @@ A curated list of powerful **free tools for developers** — coding, design, API
 - CodePen – Frontend playground
 - JSFiddle – JavaScript testing
 - StackBlitz – Online dev environment
+- [Text Tool Shed Diff Checker](https://texttoolshed.com/diff-checker/) – Compare two text revisions directly in the browser.
 
 ---
 
