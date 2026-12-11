@@ -21,6 +21,7 @@ A curated list of powerful **free tools for developers** — coding, design, API
 ---
 
 ## 🔌 API Tools
+- [FairValid](https://fairvalid.com) – Email verification via web, API and hosted MCP; eligible accounts share 300 free credits/month, with optional paid top-ups
 - Postman – API testing tool
 - Insomnia – REST & GraphQL testing
 - Hoppscotch – Open-source API tester
